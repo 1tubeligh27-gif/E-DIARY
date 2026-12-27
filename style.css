@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #f7f3eb;
+    font-family: "Roboto Condensed", sans-serif;
+}
+
+.heading {
+    font-family: "Smooch Sans", sans-serif;
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+}
+
+.question {
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: larger;
+    line-height: 1.6;
+    max-width: 700px;
+}
+
+#intro-page {
+    background-color: rgba(247, 243, 235, 0.85);
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 100vh;
+}
+
+#intro-page[hidden] {
+    display: none;
+}
+
+#diary-page {
+    width: 90%;
+    max-width: 800px;
+    min-height: 85vh;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#diary-page[hidden] {
+    display: none;
+}
+
+#diary-top {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#today-date {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#topic-input {
+    width: 100%;
+    height: 45px;
+    padding: 10px 14px;
+    font-size: 18px;
+    font-family: inherit;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    color: black;
+    resize: none;
+}
+
+#content-input {
+    width: 100%;
+    height: 60vh;
+    padding: 16px;
+    font-size: 16px;
+    line-height: 1.6;
+    font-family: inherit;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    resize: vertical;
+}
+
+#button-row {
+    display: flex;
+    font-size: larger;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+#saved-entries {
+    width: 90%;
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+#saved-entries details {
+    background-color: rgba(255, 255, 255, 0.6);
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    padding: 10px 14px;
+    margin-bottom: 10px;
+}
+
+#saved-entries summary {
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+#saved-entries p {
+    margin-top: 10px;
+    line-height: 1.6;
+}
+
+button {
+    font-family: inherit;
+    font-size: 16px;
+    padding: 10px 20px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    background-color: #fff;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #eae4d8;
+}
+
+button[hidden] {
+    display: none;
+}
