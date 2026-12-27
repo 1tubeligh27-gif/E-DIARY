@@ -1,4 +1,4 @@
-# Electronic Diary
+ Electronic Diary
 
 This is a simple electronic diary I built to keep records and collect my memories.
 You can try it too. No one has to lose their diary anymore.
@@ -7,7 +7,7 @@ IT USES JS,CSS AND HTML ONLY.
 
 
 
-## How to use it
+SETUP:
 
 You can run it locally in your browser. Just clone the repo and open the file:
 
@@ -17,7 +17,7 @@ git clone https://github.com/1tubeligh27-gif/E-DIARY
 cd E-DAIRY
 ```
 
-## How it works
+ How to use:
 
 - Click **OPEN DIARY** to write today's entry
 - Put a topic at the top, write whatever you want below it
