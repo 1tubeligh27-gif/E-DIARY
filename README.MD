@@ -25,3 +25,4 @@ cd E-DAIRY
 - Click **OLD DIARIES** to read anything you wrote before
 - Click **BACK** to return to the main screen
 
+DEMO LINK: https://incredible-narwhal-9a4caf.netlify.app/
